@@ -1,1 +1,2 @@
 # lipstick_man
+русланоид
